@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MMI DAY 26 – JPO BUT MMi Toulon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <div class="logo">
+      <img src="assets/logo-mmi-day.svg" alt="Logo MMI Day 26" />
+      <div class="logo-text">
+        <span class="eyebrow">BUT MMi Toulon</span>
+        <strong>MMI DAY 26</strong>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Navigation principale">
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu">☰</button>
+      <ul id="menu" class="nav__links">
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#programme">Programme</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#inscription">Inscription</a></li>
+      </ul>
+    </nav>
+    <div class="topbar__cta">
+      <a class="pill pill--secondary" href="#plan">Voir le plan</a>
+      <a class="pill" href="#inscription">Je m'inscris</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero">
+      <div class="hero__content">
+        <p class="eyebrow">Journée Portes Ouvertes • 26 mars</p>
+        <h1>Bienvenue à <span>MMI DAY</span></h1>
+        <p class="lead">Plonge dans l'univers pop art du BUT MMi Toulon : ateliers immersifs, projets qui claquent et une communauté créative prête à t'accueillir.</p>
+        <div class="hero__actions">
+          <a class="pill" href="#inscription">Réserver ma place</a>
+          <a class="pill pill--ghost" href="#programme">Découvrir le programme</a>
+        </div>
+        <div class="badges">
+          <span class="badge">Workshops créa</span>
+          <span class="badge">Démo XR</span>
+          <span class="badge">Rencontres étudiants</span>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero-card">
+          <div class="stamp">POP!</div>
+          <p class="tiny">Campus <strong>Toulon</strong> · 26/03 · 10h - 17h</p>
+          <div class="hero-bubble">
+            <div class="bubble__title">MMI</div>
+            <div class="bubble__subtitle">DAY 26</div>
+            <div class="bubble__tag">JPO</div>
+          </div>
+          <div class="floating floating--one"></div>
+          <div class="floating floating--two"></div>
+          <div class="floating floating--three"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programme" class="section program">
+      <div class="section__header">
+        <p class="eyebrow">Programme</p>
+        <h2>Une journée pleine de punch</h2>
+        <p class="lead">Des stands thématiques, un parcours portfolio et des démonstrations en direct pour vivre l'expérience MMi.</p>
+      </div>
+      <div class="program__grid">
+        <article class="card">
+          <div class="card__header">
+            <span class="pill pill--tiny">10h00</span>
+            <span class="emoji">🚀</span>
+          </div>
+          <h3>Kick-off & Icebreaker</h3>
+          <p>Mot d'accueil, présentation du BUT et mini-challenges pour te mettre dans l'ambiance.</p>
+        </article>
+        <article class="card">
+          <div class="card__header">
+            <span class="pill pill--tiny">11h00</span>
+            <span class="emoji">🎨</span>
+          </div>
+          <h3>Ateliers Créatifs</h3>
+          <p>UX/UI, motion, développement web : choisis ton atelier et repars avec une mini production.</p>
+        </article>
+        <article class="card">
+          <div class="card__header">
+            <span class="pill pill--tiny">14h00</span>
+            <span class="emoji">🛰️</span>
+          </div>
+          <h3>Lab & XR Zone</h3>
+          <p>Découvre les projets AR/VR, les bornes interactives et nos prototypes technologiques.</p>
+        </article>
+        <article class="card">
+          <div class="card__header">
+            <span class="pill pill--tiny">16h00</span>
+            <span class="emoji">💬</span>
+          </div>
+          <h3>Rencontres & Portfolios</h3>
+          <p>Discute avec les étudiants, explore les books et obtiens des conseils pour rejoindre MMi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="plan" class="section map">
+      <div class="map__panel">
+        <div class="map__title">
+          <p class="eyebrow">Plan interactif</p>
+          <h2>Choisis ta vue</h2>
+        </div>
+        <div class="map__tabs" role="tablist">
+          <button class="tab active" role="tab" aria-selected="true">Vue liste</button>
+          <button class="tab" role="tab" aria-selected="false">Vue carte</button>
+          <button class="tab" role="tab" aria-selected="false">Vue reels</button>
+        </div>
+        <div class="map__body">
+          <div class="map__card">
+            <div>
+              <h3>Stand Design</h3>
+              <p>Sketching, UI kits et micro-interactions.</p>
+            </div>
+            <span class="pill pill--tiny">Hall B</span>
+          </div>
+          <div class="map__card">
+            <div>
+              <h3>Stand Dév</h3>
+              <p>Front-end, data viz et prototypage.</p>
+            </div>
+            <span class="pill pill--tiny">FabLab</span>
+          </div>
+          <div class="map__card">
+            <div>
+              <h3>Stand Com</h3>
+              <p>Stratégie, storytelling et social media.</p>
+            </div>
+            <span class="pill pill--tiny">Agora</span>
+          </div>
+        </div>
+      </div>
+      <div class="map__visual">
+        <div class="map__bubble">MMi City</div>
+        <div class="map__pin map__pin--design">🎨</div>
+        <div class="map__pin map__pin--dev">💻</div>
+        <div class="map__pin map__pin--com">📣</div>
+        <div class="map__radar"></div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+      <div class="section__header">
+        <p class="eyebrow">Portfolio</p>
+        <h2>Les projets qui font boom</h2>
+        <p class="lead">Découvrez les réalisations des étudiants : interfaces percutantes, expériences immersives et campagnes qui claquent.</p>
+      </div>
+      <div class="portfolio__filters">
+        <button class="pill pill--ghost active">Tous</button>
+        <button class="pill pill--ghost">UX/UI</button>
+        <button class="pill pill--ghost">Développement</button>
+        <button class="pill pill--ghost">Motion</button>
+      </div>
+      <div class="portfolio__grid">
+        <article class="folio-card">
+          <div class="folio-card__img gradient gradient--sun"></div>
+          <div class="folio-card__body">
+            <h3>March Open Days</h3>
+            <p>Identité ludique et système graphique pop pour la promo JPO.</p>
+            <div class="tags"><span>#design</span><span>#brand</span></div>
+          </div>
+        </article>
+        <article class="folio-card">
+          <div class="folio-card__img gradient gradient--violet"></div>
+          <div class="folio-card__body">
+            <h3>XR Campus Tour</h3>
+            <p>Application AR pour explorer les salles et ateliers en 3D.</p>
+            <div class="tags"><span>#xr</span><span>#3d</span></div>
+          </div>
+        </article>
+        <article class="folio-card">
+          <div class="folio-card__img gradient gradient--aqua"></div>
+          <div class="folio-card__body">
+            <h3>Study Abroad Reel</h3>
+            <p>Montage vertical vitaminé pour présenter les semestres internationaux.</p>
+            <div class="tags"><span>#video</span><span>#motion</span></div>
+          </div>
+        </article>
+        <article class="folio-card">
+          <div class="folio-card__img gradient gradient--magenta"></div>
+          <div class="folio-card__body">
+            <h3>Eco Dev Tracker</h3>
+            <p>Dashboard web pour suivre l'impact des projets responsables.</p>
+            <div class="tags"><span>#dev</span><span>#data</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="section__header">
+        <p class="eyebrow">FAQ</p>
+        <h2>On répond avant que tu demandes</h2>
+      </div>
+      <div class="accordion" role="tablist">
+        <button class="accordion__item" aria-expanded="false">
+          <span>Dois-je m'inscrire à l'avance ?</span>
+          <span class="icon">＋</span>
+          <p class="accordion__panel">Oui, l'inscription est gratuite mais obligatoire pour mieux organiser les ateliers et t'envoyer les infos pratiques.</p>
+        </button>
+        <button class="accordion__item" aria-expanded="false">
+          <span>Comment venir ?</span>
+          <span class="icon">＋</span>
+          <p class="accordion__panel">Le campus est accessible en bus (lignes 1 et 36), en vélo et en voiture. Un fléchage pop art t'accueillera dès l'entrée.</p>
+        </button>
+        <button class="accordion__item" aria-expanded="false">
+          <span>Dois-je apporter quelque chose ?</span>
+          <span class="icon">＋</span>
+          <p class="accordion__panel">Ton smartphone ou laptop suffit pour tester les prototypes. On fournit le reste : stickers, tote bag et bonne humeur.</p>
+        </button>
+      </div>
+    </section>
+
+    <section id="inscription" class="section cta">
+      <div class="cta__content">
+        <p class="eyebrow">Inscription</p>
+        <h2>Prêt·e pour l'aventure MMi ?</h2>
+        <p>Réserve ta place en quelques clics et reçois ton pass digital personnalisé. On garde un badge pop art juste pour toi.</p>
+      </div>
+      <form class="cta__form">
+        <label class="field">
+          <span>Nom complet</span>
+          <input type="text" name="fullname" placeholder="Ton blaze" required />
+        </label>
+        <label class="field">
+          <span>Email</span>
+          <input type="email" name="email" placeholder="hello@example.com" required />
+        </label>
+        <label class="field">
+          <span>Parcours préféré</span>
+          <select name="path">
+            <option>UX/UI</option>
+            <option>Développement</option>
+            <option>Communication</option>
+            <option>Motion</option>
+          </select>
+        </label>
+        <button type="submit" class="pill">Je réserve</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="logo">
+      <img src="assets/logo-mmi-day.svg" alt="Logo MMI Day 26" />
+      <div class="logo-text">
+        <span class="eyebrow">BUT MMi Toulon</span>
+        <strong>MMI DAY 26</strong>
+      </div>
+    </div>
+    <p>Une journée pop art imaginée par les étudiant·e·s MMi. Rejoins-nous pour donner du boom à tes projets !</p>
+    <div class="footer__links">
+      <a href="#hero">Accueil</a>
+      <a href="#programme">Programme</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
